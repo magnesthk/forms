@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário Estratégico - Tráfego Pago</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fa;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            margin-top: 20px;
+            color: #004a99;
+            text-align: center;
+        }
+        p {
+            text-align: center;
+            max-width: 700px;
+            color: #555;
+        }
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 6px;
+            color: #333;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+        textarea {
+            resize: vertical;
+        }
+        button {
+            background-color: #004a99;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #003366;
+        }
+    </style>
+</head>
+<body>
+    <h1>📊 Questionário Estratégico de Tráfego Pago</h1>
+    <p>Preencha este formulário para que possamos entender melhor seu negócio e criar campanhas de tráfego pago mais eficientes, otimizando resultados no Google, Meta e outras plataformas.</p>
+    <form>
+        <div class="form-group">
+            <label>1. Nome da empresa e segmento de atuação:</label>
+            <input type="text" name="empresa" required>
+        </div>
+        <div class="form-group">
+            <label>2. Quem é o seu público-alvo ideal?</label>
+            <textarea name="publico" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+            <label>3. Principais produtos ou serviços oferecidos:</label>
+            <textarea name="produtos" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+            <label>4. Qual é o ticket médio das suas vendas?</label>
+            <input type="text" name="ticket">
+        </div>
+        <div class="form-group">
+            <label>5. Já investiu em tráfego pago antes? Quais plataformas utilizou?</label>
+            <input type="text" name="historico">
+        </div>
+        <div class="form-group">
+            <label>6. Objetivo principal com anúncios pagos:</label>
+            <select name="objetivo">
+                <option value="vendas">Aumentar vendas</option>
+                <option value="clientes">Gerar mais clientes</option>
+                <option value="marca">Fortalecer a marca</option>
+                <option value="outro">Outro</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>7. Orçamento mensal disponível para tráfego pago:</label>
+            <input type="text" name="orcamento">
+        </div>
+        <div class="form-group">
+            <label>8. Como mede atualmente os resultados de marketing?</label>
+            <textarea name="metricas" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+            <label>9. Quais canais digitais já utiliza?</label>
+            <input type="text" name="canais">
+        </div>
+        <div class="form-group">
+            <label>10. Existe sazonalidade que impacta seu negócio?</label>
+            <textarea name="sazonalidade" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+            <label>11. Promoções ou campanhas ativas no momento:</label>
+            <input type="text" name="campanha">
+        </div>
+        <div class="form-group">
+            <label>12. Maior desafio atual no marketing:</label>
+            <textarea name="dificuldade" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+            <label>13. Possui equipe interna para marketing?</label>
+            <select name="equipe">
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>14. Está disposto(a) a testar novas estratégias?</label>
+            <select name="abertura">
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>15. Observações adicionais ou informações relevantes:</label>
+            <textarea name="observacoes" rows="3"></textarea>
+        </div>
+        <button type="submit">Enviar Respostas</button>
+    </form>
+</body>
+</html>
